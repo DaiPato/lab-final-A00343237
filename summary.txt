@@ -1,0 +1,3 @@
+In this lab i practiced IPv4 addreessing and network commands.
+I managed background processes with jobs, fg, bg, kill and pkill.
+I used Git branches, revert and tags, and pushed to Github.
